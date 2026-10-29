@@ -13,5 +13,6 @@ on:
 
 jobs:
   compose-oci:
+    if: false
     uses: openads-project/openads-dev-environment/.github/workflows/compose-oci.yml@main
     secrets: inherit
