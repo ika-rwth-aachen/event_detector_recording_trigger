@@ -1,0 +1,5 @@
+<library path="event_detector_recording_trigger_plugin">
+  <class type="event_detector_recording_trigger_plugin::BagRecordingProximityRule" base_class_type="event_detector::AnalysisRule" />
+  <class type="event_detector_recording_trigger_plugin::LidarObjectDetectionRule" base_class_type="event_detector::AnalysisRule" />
+  <class type="event_detector_recording_trigger_plugin::ShadowModeEvaluatorRule" base_class_type="event_detector::AnalysisRule" />
+</library>

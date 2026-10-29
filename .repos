@@ -1,0 +1,13 @@
+repositories:
+  perception_interfaces:
+    type: git
+    url: https://github.com/ika-rwth-aachen/perception_interfaces.git
+    version: main
+  event_detector:
+    type: git
+    url: https://gitlab.ika.rwth-aachen.de/fb-fi/its-modules/analysis/event_detector.git
+    version: add-application_monitoring_interfaces
+  event_detector_bag_recording_msgs:
+    type: git
+    url: https://gitlab.ika.rwth-aachen.de/fb-fi/its-modules/analysis/event_detector_bag_recording_msgs.git
+    version: main
