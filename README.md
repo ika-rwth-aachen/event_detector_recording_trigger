@@ -1,11 +1,13 @@
 # Event Detector Action Plugin | *Recording Trigger*
 
 <p align="center">
-  <!--<img src="https://img.shields.io/github/v/release/ika-rwth-aachen/event_detector_recording_trigger"/>-->
-  <img src="https://img.shields.io/github/license/ika-rwth-aachen/event_detector_recording_trigger"/>
+  <a href="https://www.ros.org"><img src="https://img.shields.io/badge/ROS 2-jazzy-22314e"/></a>
+  <a href="https://github.com/ika-rwth-aachen/event_detector_recording_trigger/releases/latest"><img src="https://img.shields.io/github/v/release/ika-rwth-aachen/event_detector_recording_trigger"/></a>
+  <a href="https://github.com/ika-rwth-aachen/event_detector_recording_trigger/blob/main/LICENSE"><img src="https://img.shields.io/github/license/ika-rwth-aachen/event_detector_recording_trigger"/></a>
   <!--<a href="https://github.com/ika-rwth-aachen/event_detector_recording_trigger/actions/workflows/docker-ros.yml"><img src="https://github.com/ika-rwth-aachen/event_detector_recording_trigger/actions/workflows/docker-ros.yml/badge.svg"/></a>-->
+  <a href="https://github.com/ika-rwth-aachen/event_detector_recording_trigger/actions/workflows/helm-oci.yml"><img src="https://github.com/ika-rwth-aachen/event_detector_recording_trigger/actions/workflows/helm-oci.yml/badge.svg"/></a>
   <a href="https://ika-rwth-aachen.github.io/event_detector_recording_trigger/"><img src="https://github.com/ika-rwth-aachen/event_detector_recording_trigger/actions/workflows/docs.yml/badge.svg"/></a>
-  <img src="https://img.shields.io/badge/ROS 2-jazzy-293754"/>
+  <a href="https://github.com/ika-rwth-aachen/event_detector_recording_trigger/actions/workflows/consistency.yml"><img src="https://github.com/ika-rwth-aachen/event_detector_recording_trigger/actions/workflows/consistency.yml/badge.svg"/></a>
 </p>
 
 <p align="center">
@@ -102,11 +104,11 @@ Subscriptions for buffering data are specified via the core parameter [`client_p
 
 #### Published Topics
 
-None by default. Each analysis rule publishes [`event_detector_bag_recording_msgs/msg/StartRecording`](https://github.com/ika-rwth-aachen/event_detector_bag_recording_msgs/blob/main/msg/StartRecording.msg) and [`event_detector_bag_recording_msgs/msg/EndRecording`](https://github.com/ika-rwth-aachen/event_detector_bag_recording_msgs/blob/main/msg/EndRecording.msg) messages on rule-specific topics. The `ShadowModeEvaluatorRule` additionally publishes `shadow_mode_detection_eval_msgs/msg/DetectionEvalMetrics`.
+None by default. Each analysis rule publishes [`event_detector_bag_recording_msgs/msg/StartRecording`](https://github.com/ika-rwth-aachen/event_detector_bag_recording_msgs/blob/main/event_detector_bag_recording_msgs/msg/StartRecording.msg) and [`event_detector_bag_recording_msgs/msg/EndRecording`](https://github.com/ika-rwth-aachen/event_detector_bag_recording_msgs/blob/main/event_detector_bag_recording_msgs/msg/EndRecording.msg) messages on rule-specific topics. The `ShadowModeEvaluatorRule` additionally publishes `shadow_mode_detection_eval_msgs/msg/DetectionEvalMetrics`.
 
 #### Parameters
 
-Parameters of the core event detector are [documented here](https://github.com/ika-rwth-aachen/event_detector?tab=readme-ov-file#parameters). Each analysis rule additionally defines its own parameters under `rule_params.<RULE_NAME>.parameters`, documented per rule in the [*plugin README*](event_detector_recording_trigger_plugin/README.md#analysis-rules).
+Parameters of the core event detector are [documented here](https://github.com/ika-rwth-aachen/event_detector?tab=readme-ov-file#parameters). Each analysis rule additionally defines its own parameters under `rule_params.<RULE_NAME>.parameters`, documented per rule in the [*plugin README*](event_detector_recording_trigger_plugin/README.md#analysis-rules). Parameters for the trigger targets (`target_clients`, `start_topics.<CLIENT>`, `stop_topics.<CLIENT>`, `target_topics.<CLIENT>`) are shared by all rules deriving from `BagRecordingTriggerRule`, see [*Base parameters*](event_detector_recording_trigger_plugin/README.md#base-parameters-bagrecordingtriggerrule).
 
 </details>
 
@@ -124,7 +126,7 @@ The recording trigger plugin supports all ROS message types supported by the cor
 
 In general, follow the [generic instructions](https://github.com/ika-rwth-aachen/event_detector?tab=readme-ov-file#how-to-implement-a-custom-analysis-rule) for implementing a custom analysis rule in the event detector framework.
 
-Rules in this plugin that trigger a recording on *another* event detector should derive from `BagRecordingTriggerRule` ([header](event_detector_recording_trigger_plugin/include/event_detector_recording_trigger_plugin/BagRecordingTriggerRule.hpp)). It sets up the `StartRecording` / `EndRecording` publishers per target client and exposes `start(...)` and `stop(...)` helpers, so a custom rule only has to implement the detection logic in `evaluate()` and call `start(...)` once an event is detected. See `LidarObjectDetectionRule` and `ShadowModeEvaluatorRule` for reference implementations.
+Rules in this plugin that trigger a recording on *another* event detector should derive from [`event_detector_recording_trigger_plugin::BagRecordingTriggerRule`](event_detector_recording_trigger_plugin/include/event_detector_recording_trigger_plugin/BagRecordingTriggerRule.hpp). It sets up the `StartRecording` / `EndRecording` publishers per target client (configured via its [*base parameters*](event_detector_recording_trigger_plugin/README.md#base-parameters-bagrecordingtriggerrule)) and exposes `start(...)` and `stop(...)` helpers, so a custom rule only has to implement the detection logic in `evaluate()` and call `start(...)` once an event is detected. See `LidarObjectDetectionRule` and `ShadowModeEvaluatorRule` for reference implementations.
 
 </details>
 
@@ -148,7 +150,7 @@ Development and maintenance of this repository are supported by the following pr
 
 | Project | Funding Institution | Grant Number |
 | --- | --- | --- |
-| [autotech.agil](https://www.autotechagil.de/) | 🇩🇪 Federal Ministry for Research, Technology and Space (BMFTR) | 1IS22088A |
+| [autotech.agil](https://www.autotechagil.de/) | 🇩🇪 Federal Ministry for Research, Technology and Space (BMFTR) | 01IS22088A |
 | [iEXODDUS](https://iexoddus-project.eu/) | 🇪🇺 European Union | 101146091 |
 
 <p>

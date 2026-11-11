@@ -20,7 +20,7 @@ Wraps the core `event_detector.launch.py` and loads this plugin.
 
 ## Analysis Rules
 
-All rules in this plugin detect an event on the buffered data and then publish [`event_detector_bag_recording_msgs/msg/StartRecording`](https://github.com/ika-rwth-aachen/event_detector_bag_recording_msgs/blob/main/msg/StartRecording.msg) (and, on early stop, [`EndRecording`](https://github.com/ika-rwth-aachen/event_detector_bag_recording_msgs/blob/main/msg/EndRecording.msg)) messages that an [`event_detector_bag_recording`](https://github.com/ika-rwth-aachen/event_detector_bag_recording) node consumes. Only topics previously buffered by that node can actually be recorded.
+All rules in this plugin detect an event on the buffered data and then publish [`event_detector_bag_recording_msgs/msg/StartRecording`](https://github.com/ika-rwth-aachen/event_detector_bag_recording_msgs/blob/main/event_detector_bag_recording_msgs/msg/StartRecording.msg) (and, on early stop, [`EndRecording`](https://github.com/ika-rwth-aachen/event_detector_bag_recording_msgs/blob/main/event_detector_bag_recording_msgs/msg/EndRecording.msg)) messages that an [`event_detector_bag_recording`](https://github.com/ika-rwth-aachen/event_detector_bag_recording) node consumes. Only topics previously buffered by that node can actually be recorded.
 
 All rule parameters below are relative to the core event detector parameter [`rule_params.<RULE_NAME>.parameters`](https://github.com/ika-rwth-aachen/event_detector?tab=readme-ov-file#parameters). Core event detector topics and parameters are [documented here](https://github.com/ika-rwth-aachen/event_detector?tab=readme-ov-file#parameters).
 
@@ -38,14 +38,14 @@ The poses listed in `trigger_topics` are buffered by the event detector (configu
 
 | Topic | Type | Description |
 | --- | --- | --- |
-| `<end_recording_topic>` | [`event_detector_bag_recording_msgs/msg/EndRecording`](https://github.com/ika-rwth-aachen/event_detector_bag_recording_msgs/blob/main/msg/EndRecording.msg) | notification that a triggered recording ended early; the recording is removed from the rule's list of active recordings |
+| `<end_recording_topic>` | [`event_detector_bag_recording_msgs/msg/EndRecording`](https://github.com/ika-rwth-aachen/event_detector_bag_recording_msgs/blob/main/event_detector_bag_recording_msgs/msg/EndRecording.msg) | notification that a triggered recording ended early; the recording is removed from the rule's list of active recordings |
 
 #### Published Topics
 
 | Topic | Type | Description |
 | --- | --- | --- |
-| `<start_recording_topic>` | [`event_detector_bag_recording_msgs/msg/StartRecording`](https://github.com/ika-rwth-aachen/event_detector_bag_recording_msgs/blob/main/msg/StartRecording.msg) | starts a recording of `record_topics` over `[now - lead_time, now - lead_time + max_duration]` |
-| `<end_recording_topic>` | [`event_detector_bag_recording_msgs/msg/EndRecording`](https://github.com/ika-rwth-aachen/event_detector_bag_recording_msgs/blob/main/msg/EndRecording.msg) | stops a running recording when the actors move apart again |
+| `<start_recording_topic>` | [`event_detector_bag_recording_msgs/msg/StartRecording`](https://github.com/ika-rwth-aachen/event_detector_bag_recording_msgs/blob/main/event_detector_bag_recording_msgs/msg/StartRecording.msg) | starts a recording of `record_topics` over `[now - lead_time, now - lead_time + max_duration]` |
+| `<end_recording_topic>` | [`event_detector_bag_recording_msgs/msg/EndRecording`](https://github.com/ika-rwth-aachen/event_detector_bag_recording_msgs/blob/main/event_detector_bag_recording_msgs/msg/EndRecording.msg) | stops a running recording when the actors move apart again |
 
 #### Parameters
 
@@ -74,8 +74,8 @@ Per vehicle, the event detector must buffer `perception_msgs__EgoData` and `perc
 
 | Topic | Type | Description |
 | --- | --- | --- |
-| `<start_topics.<CLIENT>>` | [`event_detector_bag_recording_msgs/msg/StartRecording`](https://github.com/ika-rwth-aachen/event_detector_bag_recording_msgs/blob/main/msg/StartRecording.msg) | one message per target client, requesting a recording of `target_topics.<CLIENT>` over the last 3 s |
-| `<stop_topics.<CLIENT>>` | [`event_detector_bag_recording_msgs/msg/EndRecording`](https://github.com/ika-rwth-aachen/event_detector_bag_recording_msgs/blob/main/msg/EndRecording.msg) | advertised for completeness; not published by this rule |
+| `<start_topics.<CLIENT>>` | [`event_detector_bag_recording_msgs/msg/StartRecording`](https://github.com/ika-rwth-aachen/event_detector_bag_recording_msgs/blob/main/event_detector_bag_recording_msgs/msg/StartRecording.msg) | one message per target client, requesting a recording of `target_topics.<CLIENT>` over the last 3 s |
+| `<stop_topics.<CLIENT>>` | [`event_detector_bag_recording_msgs/msg/EndRecording`](https://github.com/ika-rwth-aachen/event_detector_bag_recording_msgs/blob/main/event_detector_bag_recording_msgs/msg/EndRecording.msg) | advertised for completeness; not published by this rule |
 
 #### Parameters
 
@@ -114,8 +114,8 @@ The event detector must buffer `perception_msgs__ObjectList` for the configured 
 | Topic | Type | Description |
 | --- | --- | --- |
 | `<metrics_topic>` | `shadow_mode_detection_eval_msgs/msg/DetectionEvalMetrics` | per-frame and rolling-window discrepancy metrics, model metadata, and trigger decisions (incl. suppressed ones); published for every evaluated frame pair |
-| `<start_topics.<CLIENT>>` | [`event_detector_bag_recording_msgs/msg/StartRecording`](https://github.com/ika-rwth-aachen/event_detector_bag_recording_msgs/blob/main/msg/StartRecording.msg) | one message per target client for every trigger not suppressed by cooldown or budget, requesting a recording of `target_topics.<CLIENT>` from `past_buffer_duration` before to `future_duration` after the trigger |
-| `<stop_topics.<CLIENT>>` | [`event_detector_bag_recording_msgs/msg/EndRecording`](https://github.com/ika-rwth-aachen/event_detector_bag_recording_msgs/blob/main/msg/EndRecording.msg) | advertised for completeness; not published by this rule |
+| `<start_topics.<CLIENT>>` | [`event_detector_bag_recording_msgs/msg/StartRecording`](https://github.com/ika-rwth-aachen/event_detector_bag_recording_msgs/blob/main/event_detector_bag_recording_msgs/msg/StartRecording.msg) | one message per target client for every trigger not suppressed by cooldown or budget, requesting a recording of `target_topics.<CLIENT>` from `past_buffer_duration` before to `future_duration` after the trigger |
+| `<stop_topics.<CLIENT>>` | [`event_detector_bag_recording_msgs/msg/EndRecording`](https://github.com/ika-rwth-aachen/event_detector_bag_recording_msgs/blob/main/event_detector_bag_recording_msgs/msg/EndRecording.msg) | advertised for completeness; not published by this rule |
 
 #### Parameters
 
