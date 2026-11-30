@@ -4,7 +4,8 @@
   <a href="https://www.ros.org"><img src="https://img.shields.io/badge/ROS 2-jazzy-22314e"/></a>
   <a href="https://github.com/ika-rwth-aachen/event_detector_recording_trigger/releases/latest"><img src="https://img.shields.io/github/v/release/ika-rwth-aachen/event_detector_recording_trigger"/></a>
   <a href="https://github.com/ika-rwth-aachen/event_detector_recording_trigger/blob/main/LICENSE"><img src="https://img.shields.io/github/license/ika-rwth-aachen/event_detector_recording_trigger"/></a>
-  <!--<a href="https://github.com/ika-rwth-aachen/event_detector_recording_trigger/actions/workflows/docker-ros.yml"><img src="https://github.com/ika-rwth-aachen/event_detector_recording_trigger/actions/workflows/docker-ros.yml/badge.svg"/></a>-->
+  <br>
+  <a href="https://github.com/ika-rwth-aachen/event_detector_recording_trigger/actions/workflows/docker-ros.yml"><img src="https://github.com/ika-rwth-aachen/event_detector_recording_trigger/actions/workflows/docker-ros.yml/badge.svg"/></a>
   <a href="https://github.com/ika-rwth-aachen/event_detector_recording_trigger/actions/workflows/helm-oci.yml"><img src="https://github.com/ika-rwth-aachen/event_detector_recording_trigger/actions/workflows/helm-oci.yml/badge.svg"/></a>
   <a href="https://ika-rwth-aachen.github.io/event_detector_recording_trigger/"><img src="https://github.com/ika-rwth-aachen/event_detector_recording_trigger/actions/workflows/docs.yml/badge.svg"/></a>
   <a href="https://github.com/ika-rwth-aachen/event_detector_recording_trigger/actions/workflows/consistency.yml"><img src="https://github.com/ika-rwth-aachen/event_detector_recording_trigger/actions/workflows/consistency.yml/badge.svg"/></a>

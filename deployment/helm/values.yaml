@@ -1,13 +1,12 @@
 openadservice:
   name: event-detector-recording-trigger
-  image: gitlab.ika.rwth-aachen.de:5050/fb-fi/its-modules/analysis/event_detector_recording_trigger:v1.0.0
+  image: gitlab.ika.rwth-aachen.de:5050/fb-fi/its-modules/analysis/event_detector_recording_trigger:v1.0.1
   env:
     # --- name ------
     NAMESPACE: /
     NAME: event_detector_recording_trigger_plugin
     # --- other -----
     LOG_LEVEL: info
-    USE_SIM_TIME: false
     PARAMS: /docker-ros/ws/install/event_detector_recording_trigger_plugin/share/event_detector_recording_trigger_plugin/config/params.yml
     STARTUP_STATE: None
   args:
