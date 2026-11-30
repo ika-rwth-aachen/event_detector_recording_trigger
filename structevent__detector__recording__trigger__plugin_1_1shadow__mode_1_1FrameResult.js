@@ -1,0 +1,26 @@
+var structevent__detector__recording__trigger__plugin_1_1shadow__mode_1_1FrameResult =
+[
+    [ "baseline_only_count", "structevent__detector__recording__trigger__plugin_1_1shadow__mode_1_1FrameResult.html#a3f31ce76fc493840c3f97acc55b09b35", null ],
+    [ "candidate_only_count", "structevent__detector__recording__trigger__plugin_1_1shadow__mode_1_1FrameResult.html#ab1c3f874421ca00c42004368d9106aab", null ],
+    [ "category_counts", "structevent__detector__recording__trigger__plugin_1_1shadow__mode_1_1FrameResult.html#a74ba39c7c7e2605c73f4af8610ad4942", null ],
+    [ "class_mismatches", "structevent__detector__recording__trigger__plugin_1_1shadow__mode_1_1FrameResult.html#a55a3bdb27ee456c92a24be27b07d3a6f", null ],
+    [ "discrepancy_score", "structevent__detector__recording__trigger__plugin_1_1shadow__mode_1_1FrameResult.html#a7b3e1d8ad08f236c21d2d392767d8b77", null ],
+    [ "divergence_ratio", "structevent__detector__recording__trigger__plugin_1_1shadow__mode_1_1FrameResult.html#a707fa1b5df77cb0793b2fefdedf04fba", null ],
+    [ "matched_count", "structevent__detector__recording__trigger__plugin_1_1shadow__mode_1_1FrameResult.html#a84839293066fffdbc10684f5c22f3e04", null ],
+    [ "mean_d_confidence", "structevent__detector__recording__trigger__plugin_1_1shadow__mode_1_1FrameResult.html#ab450568fe5e56251ea4d8693227f6235", null ],
+    [ "mean_d_lat", "structevent__detector__recording__trigger__plugin_1_1shadow__mode_1_1FrameResult.html#ae25c24ec5d17b85d17481cb7be9b8a5a", null ],
+    [ "mean_d_lon", "structevent__detector__recording__trigger__plugin_1_1shadow__mode_1_1FrameResult.html#a90889425264f6c7e9edf7efb7ca80c46", null ],
+    [ "mean_delta_confidence", "structevent__detector__recording__trigger__plugin_1_1shadow__mode_1_1FrameResult.html#a0572f8dabf1ed70e6f88c44919c4a285", null ],
+    [ "mean_delta_position", "structevent__detector__recording__trigger__plugin_1_1shadow__mode_1_1FrameResult.html#a0db20ce67a4b97ea00b66f91d3faeb03", null ],
+    [ "mean_delta_yaw", "structevent__detector__recording__trigger__plugin_1_1shadow__mode_1_1FrameResult.html#aad08b2b3e219f8811392480eaf3be3ae", null ],
+    [ "mean_dh_rel", "structevent__detector__recording__trigger__plugin_1_1shadow__mode_1_1FrameResult.html#aa632117882d7aa8a5453d1d68402468a", null ],
+    [ "mean_dl_rel", "structevent__detector__recording__trigger__plugin_1_1shadow__mode_1_1FrameResult.html#a12b97447c9a8edb5dcf1b8dd50987790", null ],
+    [ "mean_dw_rel", "structevent__detector__recording__trigger__plugin_1_1shadow__mode_1_1FrameResult.html#abed557f58177a10949c6c4d3eb2e01bb", null ],
+    [ "mean_dx", "structevent__detector__recording__trigger__plugin_1_1shadow__mode_1_1FrameResult.html#adfb8e00b06a500aab5751e21e56449ca", null ],
+    [ "mean_dy", "structevent__detector__recording__trigger__plugin_1_1shadow__mode_1_1FrameResult.html#ada2a035e9091a873a8085492733a8c90", null ],
+    [ "mean_dyaw", "structevent__detector__recording__trigger__plugin_1_1shadow__mode_1_1FrameResult.html#adb3e418886e4a8ad6a703e6ed33be71b", null ],
+    [ "mean_dz", "structevent__detector__recording__trigger__plugin_1_1shadow__mode_1_1FrameResult.html#aed02b5eaf921cbbd82a45b0f964951be", null ],
+    [ "mean_offset", "structevent__detector__recording__trigger__plugin_1_1shadow__mode_1_1FrameResult.html#a029b7da5fdd9a94ae9c7664f7f9123ef", null ],
+    [ "objects", "structevent__detector__recording__trigger__plugin_1_1shadow__mode_1_1FrameResult.html#a3e09f4cd098026aeeace445cd4c32ae7", null ],
+    [ "score_components", "structevent__detector__recording__trigger__plugin_1_1shadow__mode_1_1FrameResult.html#a5c377bb035bb4a0f9d609475c10dda25", null ]
+];

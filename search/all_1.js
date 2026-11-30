@@ -1,0 +1,28 @@
+var searchData=
+[
+  ['b_0',['b',['../structRecordedBoxPair.html#a657725ae9b5e50bc7aea0dc5557e07f6',1,'RecordedBoxPair']]],
+  ['bagrecordingproximityrule_1',['BagRecordingProximityRule',['../classevent__detector__recording__trigger__plugin_1_1BagRecordingProximityRule.html',1,'event_detector_recording_trigger_plugin']]],
+  ['bagrecordingproximityrule_2ecpp_2',['BagRecordingProximityRule.cpp',['../BagRecordingProximityRule_8cpp.html',1,'']]],
+  ['bagrecordingproximityrule_2ehpp_3',['BagRecordingProximityRule.hpp',['../BagRecordingProximityRule_8hpp.html',1,'']]],
+  ['bagrecordingtriggerrule_4',['BagRecordingTriggerRule',['../classevent__detector__recording__trigger__plugin_1_1BagRecordingTriggerRule.html',1,'event_detector_recording_trigger_plugin']]],
+  ['bagrecordingtriggerrule_2ecpp_5',['BagRecordingTriggerRule.cpp',['../BagRecordingTriggerRule_8cpp.html',1,'']]],
+  ['bagrecordingtriggerrule_2ehpp_6',['BagRecordingTriggerRule.hpp',['../BagRecordingTriggerRule_8hpp.html',1,'']]],
+  ['baseline_5fclass_7',['baseline_class',['../structevent__detector__recording__trigger__plugin_1_1shadow__mode_1_1ObjectResult.html#af7b127f09dbd5a4508f319c00ebdb35e',1,'event_detector_recording_trigger_plugin::shadow_mode::ObjectResult']]],
+  ['baseline_5findex_8',['baseline_index',['../structevent__detector__recording__trigger__plugin_1_1shadow__mode_1_1ObjectResult.html#af6a88086677d90862b395f0bb5121523',1,'event_detector_recording_trigger_plugin::shadow_mode::ObjectResult']]],
+  ['baseline_5fmodel_5fcheckpoint_5f_9',['baseline_model_checkpoint_',['../classevent__detector__recording__trigger__plugin_1_1ShadowModeEvaluatorRule.html#a74fa50c1adca9bec2370f9b7051a78ba',1,'event_detector_recording_trigger_plugin::ShadowModeEvaluatorRule']]],
+  ['baseline_5fmodel_5fdescription_5f_10',['baseline_model_description_',['../classevent__detector__recording__trigger__plugin_1_1ShadowModeEvaluatorRule.html#a47a1ecb0a2ab89a5c65084760385ce18',1,'event_detector_recording_trigger_plugin::ShadowModeEvaluatorRule']]],
+  ['baseline_5fmodel_5fname_5f_11',['baseline_model_name_',['../classevent__detector__recording__trigger__plugin_1_1ShadowModeEvaluatorRule.html#ae158f81de0ea1506ee9d8a6192985794',1,'event_detector_recording_trigger_plugin::ShadowModeEvaluatorRule']]],
+  ['baseline_5fmodel_5fversion_5f_12',['baseline_model_version_',['../classevent__detector__recording__trigger__plugin_1_1ShadowModeEvaluatorRule.html#aaa3b217c72a82e5017a091daa976f63c',1,'event_detector_recording_trigger_plugin::ShadowModeEvaluatorRule']]],
+  ['baseline_5fonly_13',['BASELINE_ONLY',['../namespaceevent__detector__recording__trigger__plugin_1_1shadow__mode.html#aa9c76487a2ae768eda63fbdcec8f686aa9bf7eb4d283f3fed5d6c1c6ba7f79595',1,'event_detector_recording_trigger_plugin::shadow_mode']]],
+  ['baseline_5fonly_5fcount_14',['baseline_only_count',['../structevent__detector__recording__trigger__plugin_1_1shadow__mode_1_1FrameResult.html#a3f31ce76fc493840c3f97acc55b09b35',1,'event_detector_recording_trigger_plugin::shadow_mode::FrameResult']]],
+  ['baseline_5ftopic_5f_15',['baseline_topic_',['../classevent__detector__recording__trigger__plugin_1_1ShadowModeEvaluatorRule.html#a791a7601b5806fae20a193c9060a049f',1,'event_detector_recording_trigger_plugin::ShadowModeEvaluatorRule']]],
+  ['baseline_5ftotal_16',['baseline_total',['../structevent__detector__recording__trigger__plugin_1_1ShadowModeEvaluatorRule_1_1FrameRecord.html#ab3aa48bc6c6bc2cec9bae7be1c29c1de',1,'event_detector_recording_trigger_plugin::ShadowModeEvaluatorRule::FrameRecord']]],
+  ['bgpoint_17',['BGPoint',['../namespaceevent__detector__recording__trigger__plugin.html#a2f6874a90cffd0e3844d2f33773bf4a3',1,'event_detector_recording_trigger_plugin']]],
+  ['bgpolygon_18',['BGPolygon',['../namespaceevent__detector__recording__trigger__plugin.html#a216379f58dd2b746bbbd7d7c2fdb3522',1,'event_detector_recording_trigger_plugin']]],
+  ['boundingbox_19',['BoundingBox',['../structevent__detector__recording__trigger__plugin_1_1BoundingBox.html',1,'event_detector_recording_trigger_plugin::BoundingBox'],['../structevent__detector__recording__trigger__plugin_1_1BoundingBox.html#a63a5507f992daaac9f2ffc57377b7e5f',1,'event_detector_recording_trigger_plugin::BoundingBox::BoundingBox(double x, double y, double dx, double dy, double yaw)'],['../structevent__detector__recording__trigger__plugin_1_1BoundingBox.html#a179f631f7f1397b9d71f4088e3d37130',1,'event_detector_recording_trigger_plugin::BoundingBox::BoundingBox(double x, double y, double z, double dx, double dy, double dz, double yaw)']]],
+  ['box_5futils_2ecpp_20',['box_utils.cpp',['../box__utils_8cpp.html',1,'']]],
+  ['box_5futils_2ehpp_21',['box_utils.hpp',['../box__utils_8hpp.html',1,'']]],
+  ['budget_22',['BUDGET',['../classevent__detector__recording__trigger__plugin_1_1shadow__mode_1_1RecordingBudget.html#a46ca50ceb62697e06f4cbbb74fb7c042a87a05b952c33f489107b67aa06a40cb4',1,'event_detector_recording_trigger_plugin::shadow_mode::RecordingBudget']]],
+  ['budget_5f_23',['budget_',['../classevent__detector__recording__trigger__plugin_1_1ShadowModeEvaluatorRule.html#afecc8e4a49474157d410274cdfc4e6be',1,'event_detector_recording_trigger_plugin::ShadowModeEvaluatorRule']]],
+  ['budget_5fseconds_5fper_5fhour_5f_24',['budget_seconds_per_hour_',['../classevent__detector__recording__trigger__plugin_1_1ShadowModeEvaluatorRule.html#a9aa1cccded670c42fb49ca029ad79a61',1,'event_detector_recording_trigger_plugin::ShadowModeEvaluatorRule']]]
+];

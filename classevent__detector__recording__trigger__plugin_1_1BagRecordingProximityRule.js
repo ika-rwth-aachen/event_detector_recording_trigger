@@ -1,0 +1,25 @@
+var classevent__detector__recording__trigger__plugin_1_1BagRecordingProximityRule =
+[
+    [ "calculateDistance", "classevent__detector__recording__trigger__plugin_1_1BagRecordingProximityRule.html#a81b58ad9745177a5987cecf3d4a8c1cd", null ],
+    [ "evaluate", "classevent__detector__recording__trigger__plugin_1_1BagRecordingProximityRule.html#a82c2cda5a51638e9eb153cd17d1f7b49", null ],
+    [ "getRuleName", "classevent__detector__recording__trigger__plugin_1_1BagRecordingProximityRule.html#ad5afeecf28f764ea19fd9ebdfeb1c62f", null ],
+    [ "handleEndRecording", "classevent__detector__recording__trigger__plugin_1_1BagRecordingProximityRule.html#a4f1a81df2114cb1579e325a2466bf83e", null ],
+    [ "isRecordingActive", "classevent__detector__recording__trigger__plugin_1_1BagRecordingProximityRule.html#a1681b09f6daff4cb0ec1cb47860a89ad", null ],
+    [ "loadRuleParameters", "classevent__detector__recording__trigger__plugin_1_1BagRecordingProximityRule.html#a3c1d2021186ce8cec7a6a231f6c73f9d", null ],
+    [ "onInitialize", "classevent__detector__recording__trigger__plugin_1_1BagRecordingProximityRule.html#a5e29c62b8df187c39ed6bf09b1a8f4b1", null ],
+    [ "startRecording", "classevent__detector__recording__trigger__plugin_1_1BagRecordingProximityRule.html#a8342b7ba67df8ac87437099d34e41a46", null ],
+    [ "stopRecording", "classevent__detector__recording__trigger__plugin_1_1BagRecordingProximityRule.html#a5068e8230b46efd6cfeadb66d10fcd90", null ],
+    [ "validateRecordingTimes", "classevent__detector__recording__trigger__plugin_1_1BagRecordingProximityRule.html#a9ffcb3a1b79dd95181839b9a2450802a", null ],
+    [ "active_recordings_", "classevent__detector__recording__trigger__plugin_1_1BagRecordingProximityRule.html#a2ad4784d9d6fc4391f8331900773ee0c", null ],
+    [ "end_recording_publisher_", "classevent__detector__recording__trigger__plugin_1_1BagRecordingProximityRule.html#a7fb7e516ae65b157aa4709f861d02411", null ],
+    [ "end_recording_subscription_", "classevent__detector__recording__trigger__plugin_1_1BagRecordingProximityRule.html#aacca26c4854115036fde8f3a3f3a8f2f", null ],
+    [ "end_recording_topic_", "classevent__detector__recording__trigger__plugin_1_1BagRecordingProximityRule.html#a6a70504f37c6a9883ca5ba19107a935d", null ],
+    [ "lead_time_", "classevent__detector__recording__trigger__plugin_1_1BagRecordingProximityRule.html#ae6725fb98cd15b1c554d712fd5ebfb8b", null ],
+    [ "max_distance_to_start_recording_", "classevent__detector__recording__trigger__plugin_1_1BagRecordingProximityRule.html#acb33412d94f2233da1481346c2e64d99", null ],
+    [ "max_duration_", "classevent__detector__recording__trigger__plugin_1_1BagRecordingProximityRule.html#aa4fb1b23fa2140a02301d8cb6e92d45c", null ],
+    [ "min_distance_to_stop_recording_", "classevent__detector__recording__trigger__plugin_1_1BagRecordingProximityRule.html#aae03ec3ba82343d7ad4555de713cd4d3", null ],
+    [ "record_topics_", "classevent__detector__recording__trigger__plugin_1_1BagRecordingProximityRule.html#ae90e083d4c9a678375596738ffccbb2b", null ],
+    [ "start_recording_publisher_", "classevent__detector__recording__trigger__plugin_1_1BagRecordingProximityRule.html#a5637e7626fb680fa9f6266d6b215d25a", null ],
+    [ "start_recording_topic_", "classevent__detector__recording__trigger__plugin_1_1BagRecordingProximityRule.html#a94b3cbf583d116dbfaa0d26b8b28f9f2", null ],
+    [ "trigger_topics_", "classevent__detector__recording__trigger__plugin_1_1BagRecordingProximityRule.html#ad7ff1e9338a89bae84372e264ea15c47", null ]
+];

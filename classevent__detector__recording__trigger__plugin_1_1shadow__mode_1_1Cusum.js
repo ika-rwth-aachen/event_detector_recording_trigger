@@ -1,0 +1,35 @@
+var classevent__detector__recording__trigger__plugin_1_1shadow__mode_1_1Cusum =
+[
+    [ "Alarm", "classevent__detector__recording__trigger__plugin_1_1shadow__mode_1_1Cusum.html#a086c30adfb9ff0a225b1c60986171ace", [
+      [ "NONE", "classevent__detector__recording__trigger__plugin_1_1shadow__mode_1_1Cusum.html#a086c30adfb9ff0a225b1c60986171acea3a7b3c46266e60f6ae01bca69a9f57c0", null ],
+      [ "UPPER", "classevent__detector__recording__trigger__plugin_1_1shadow__mode_1_1Cusum.html#a086c30adfb9ff0a225b1c60986171acea9c15bb6a0674b349c7a01930133f439c", null ],
+      [ "LOWER", "classevent__detector__recording__trigger__plugin_1_1shadow__mode_1_1Cusum.html#a086c30adfb9ff0a225b1c60986171acea017eb90b14d7f55e2202210e21119bd4", null ]
+    ] ],
+    [ "Cusum", "classevent__detector__recording__trigger__plugin_1_1shadow__mode_1_1Cusum.html#a35154d6fefb11c47a7439a8dd4a767ae", null ],
+    [ "lastAlarmStatistic", "classevent__detector__recording__trigger__plugin_1_1shadow__mode_1_1Cusum.html#a3db82c46fca3bb794841d7ff55c3c2ec", null ],
+    [ "lower", "classevent__detector__recording__trigger__plugin_1_1shadow__mode_1_1Cusum.html#a9ba9e341ad2de07bbf883c3b93638658", null ],
+    [ "mu", "classevent__detector__recording__trigger__plugin_1_1shadow__mode_1_1Cusum.html#aa567fc68384ec9824fa07cba29e6dcf2", null ],
+    [ "name", "classevent__detector__recording__trigger__plugin_1_1shadow__mode_1_1Cusum.html#aff2271830bccb10dbd0833080fab0b43", null ],
+    [ "referenceReady", "classevent__detector__recording__trigger__plugin_1_1shadow__mode_1_1Cusum.html#aca2a959988e7c8323d8f5a687a19b10c", null ],
+    [ "setStaticReference", "classevent__detector__recording__trigger__plugin_1_1shadow__mode_1_1Cusum.html#aea84384138b0525e404816a5f23ad10d", null ],
+    [ "sigma", "classevent__detector__recording__trigger__plugin_1_1shadow__mode_1_1Cusum.html#aa558ab5bcdb378b264683161c8615b20", null ],
+    [ "threshold", "classevent__detector__recording__trigger__plugin_1_1shadow__mode_1_1Cusum.html#afa8850b8f263929feebfc8d769527442", null ],
+    [ "twoSided", "classevent__detector__recording__trigger__plugin_1_1shadow__mode_1_1Cusum.html#a2f559779cb8baebf67e56bfa8decad39", null ],
+    [ "update", "classevent__detector__recording__trigger__plugin_1_1shadow__mode_1_1Cusum.html#a7de1510336a04c2f9b519ca89cbf05cb", null ],
+    [ "upper", "classevent__detector__recording__trigger__plugin_1_1shadow__mode_1_1Cusum.html#afc1eed087b95e03a1c85e7a382ae7d9b", null ],
+    [ "last_alarm_statistic_", "classevent__detector__recording__trigger__plugin_1_1shadow__mode_1_1Cusum.html#ac32506f427ae35f44022e58829086a1e", null ],
+    [ "lower_latched_", "classevent__detector__recording__trigger__plugin_1_1shadow__mode_1_1Cusum.html#ad2806c93cf8a7556e009e03d10f4a5e8", null ],
+    [ "mu_", "classevent__detector__recording__trigger__plugin_1_1shadow__mode_1_1Cusum.html#a6ad732a1c3811ad0bfc94ede165714b4", null ],
+    [ "name_", "classevent__detector__recording__trigger__plugin_1_1shadow__mode_1_1Cusum.html#a490e876c0a583c1b08b6c07c181664d3", null ],
+    [ "params_", "classevent__detector__recording__trigger__plugin_1_1shadow__mode_1_1Cusum.html#a61b9d9de85de90ce82a86400f5257ef1", null ],
+    [ "reference_ready_", "classevent__detector__recording__trigger__plugin_1_1shadow__mode_1_1Cusum.html#a0f139b04546e625523edeff0f715f1c9", null ],
+    [ "s_lower_", "classevent__detector__recording__trigger__plugin_1_1shadow__mode_1_1Cusum.html#a2943af50b03d1137c2f2e5996807c95a", null ],
+    [ "s_upper_", "classevent__detector__recording__trigger__plugin_1_1shadow__mode_1_1Cusum.html#a13ec2921cd5d1e8545b7818d265f6e08", null ],
+    [ "sigma_", "classevent__detector__recording__trigger__plugin_1_1shadow__mode_1_1Cusum.html#a4d82e70cbb81a704121493884ab27eee", null ],
+    [ "sigma_floor_", "classevent__detector__recording__trigger__plugin_1_1shadow__mode_1_1Cusum.html#ae9ae36db9e408950284f596bd3643e74", null ],
+    [ "two_sided_", "classevent__detector__recording__trigger__plugin_1_1shadow__mode_1_1Cusum.html#a64ca81f37f035e247fc73830d6ca1a7b", null ],
+    [ "upper_latched_", "classevent__detector__recording__trigger__plugin_1_1shadow__mode_1_1Cusum.html#a48f31b82b303fda0dfbe83ee50cc3f18", null ],
+    [ "warmup_m2_", "classevent__detector__recording__trigger__plugin_1_1shadow__mode_1_1Cusum.html#a41340d1034b2fc61f028394f2723e049", null ],
+    [ "warmup_mean_", "classevent__detector__recording__trigger__plugin_1_1shadow__mode_1_1Cusum.html#ad16a2a4274dd77cd769fc11fcbad7b21", null ],
+    [ "warmup_n_", "classevent__detector__recording__trigger__plugin_1_1shadow__mode_1_1Cusum.html#a60e45e09d469b3f5bda8c8f4a0def326", null ]
+];
