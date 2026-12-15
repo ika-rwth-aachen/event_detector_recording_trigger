@@ -1,0 +1,107 @@
+event_detector_recording_trigger_plugin:
+  ros__parameters:
+
+    # use_sim_time: true
+    startup_state: 3
+
+    # buffer parameters
+    buffer:
+      default_time: 2.0
+      default_queue_size: 10
+      use_msg_stamp: true
+
+    # client names
+    clients:
+      - edge_unit
+
+    # client parameters by client name
+    client_params:
+      edge_unit:
+        data_types:
+          - perception_msgs__ObjectList
+        data_type_params:
+          perception_msgs__ObjectList:
+            topics:
+              - /perception/point_cloud_detection/object_list_baseline
+              - /perception/point_cloud_detection/object_list_candidate
+
+    rules:
+      - event_detector_recording_trigger_plugin::ShadowModeEvaluatorRule
+
+    rule_params:
+      event_detector_recording_trigger_plugin::ShadowModeEvaluatorRule:
+        enabled: true
+        period: 0.1  # evaluation interval [s] – should match the model output rate
+        parameters:
+          # Name of the event-detector client that publishes both object lists
+          client_name: "edge_unit"
+
+          # Topics under which the baseline and candidate ObjectLists are buffered.
+          # Both must be listed in client_params.edge_unit.data_type_params.perception_msgs__ObjectList.topics
+          baseline_topic: "/perception/point_cloud_detection/object_list_baseline"
+          candidate_topic: "/perception/point_cloud_detection/object_list_candidate"
+
+          # ML model metadata – all fields are optional; used to annotate every published
+          # DetectionEvalMetrics message so consumers know which model versions were compared.
+          # baseline_model_name: ""
+          # baseline_model_version: ""
+          # baseline_model_checkpoint: ""
+          # baseline_model_description: ""
+          # candidate_model_name: ""
+          # candidate_model_version: ""
+          # candidate_model_checkpoint: ""
+          # candidate_model_description: ""
+
+          # Frame pairing: both models stamp their ObjectList with the originating point cloud stamp,
+          # so frame pairs have identical stamps. Frames without counterpart are counted as unpaired.
+          stamp_tolerance: 0.0  # [s] max stamp difference of a frame pair (0 = identical stamps)
+
+          # [1] QUANTIFY: class-agnostic Hungarian association on rotated BEV IoU, TIDE-style categories
+          iou_fg: 0.5  # foreground threshold: same-class pairs with IoU >= iou_fg are AGREEMENT, below it LOCALIZATION
+          iou_bg: 0.1  # background threshold: pairs with IoU < iou_bg are rejected (objects become BASELINE_ONLY / CANDIDATE_ONLY)
+
+          # [2] CONFIRM (a): M-of-N persistence of BASELINE_ONLY / CANDIDATE_ONLY / CLASSIFICATION objects
+          persistence_m: 3        # required hits ...
+          persistence_n: 5        # ... within the last N frames
+          persistence_gate: 1.5   # [m] frame-to-frame association gate
+
+          # [2] CONFIRM (b): CUSUM on [discrepancy_score, baseline_only_rate, mean_offset]
+          cusum_k: 0.5             # slack [sigma]
+          cusum_h: 5.0             # alarm threshold [sigma]
+          cusum_z_clip: 2.5        # max standardized sample per frame [sigma]: with k=0.5, h=5 an alarm needs
+                                   # >= 3 elevated frames, so single outlier frames cannot alarm (0 = no clipping)
+          reference_frames: 600    # online warm-up for mu0 / sigma0 (at 10 Hz: 60 s), no SYSTEMATIC triggers before
+          # Optional static reference (e.g. from an A/A run), 3 values each in the channel order above;
+          # omit both to use the online warm-up
+          # reference_mu: [0.05, 0.01, 0.0]
+          # reference_sigma: [0.03, 0.02, 0.05]
+
+          # [3] DECIDE
+          point_threshold: 0.0           # D_t threshold for single-frame POINT triggers (0 = disabled)
+          budget_seconds_per_hour: 300.0 # raw-data recording budget (token bucket, 0 = unlimited)
+          trigger_cooldown: 5.0          # [s] minimum time between two recordings
+
+          # Recording window around the trigger event
+          past_buffer_duration: 3.0  # [s] ring-buffer context before the trigger
+          future_duration: 0.0       # [s] additional capture after the trigger
+
+          # Rolling window for aggregated metrics (count-based, not time-based)
+          # at 10 Hz: 50 frames = 5 s of history
+          aggregation_window_size: 50
+
+          # Base parameters (BagRecordingTriggerRule)
+          target_clients:
+            - edge_unit
+          start_topics:
+            edge_unit: /event_detector_bag_recording_plugin/start_recording
+          stop_topics:
+            edge_unit: /event_detector_bag_recording_plugin/end_recording
+          target_topics:
+            edge_unit:
+              - /tf
+              - /tf_static
+              - /drivers/camera1/image_raw/compressed
+              - /drivers/camera2/image_raw/compressed
+              - /drivers/lidar/points/cloudini
+              - /perception/point_cloud_detection/object_list_baseline
+              - /perception/point_cloud_detection/object_list_candidate
