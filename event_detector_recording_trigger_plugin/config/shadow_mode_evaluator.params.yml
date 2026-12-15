@@ -89,7 +89,7 @@ event_detector_recording_trigger_plugin:
           # at 10 Hz: 50 frames = 5 s of history
           aggregation_window_size: 50
 
-          # Recording infrastructure (BagRecordingTriggerRule)
+          # Base parameters (BagRecordingTriggerRule)
           target_clients:
             - edge_unit
           start_topics:
